@@ -1,5 +1,61 @@
-<app-header/>
-<h1>
-  Hello world!
-</h1>
-<app-footer/>
+<app-header />
+<div class="hero bg-blue-100 grid lg:grid-cols-2 gap-8 h-full px-5 py-12">
+  <div class="flex flex-col justify-center space-y-6 p-6 text-center lg:text-left">
+    <h1
+      class="text-4xl sm:text-5xl lg:text-7xl font-bold text-gray-900 leading-tight"
+    >
+      Meet your <br />
+      <span class="text-cyan-600 fav-font">favorite</span> new (old) marketing
+      channel
+    </h1>
+
+    <p class="text-gray-700 text-base sm:text-lg lg:text-xl max-w-xl mx-auto lg:mx-0">
+      Remarkable results. Easier than email. Postcard marketing reinvented for
+      modern ecommerce.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center sm:space-x-4 space-y-4 sm:space-y-0 justify-center lg:justify-start">
+      <button
+        class="border-t-2 border-l-2 border-r-6 border-b-6 rounded-xl px-6 py-3 bg-orange-500 border-gray-700 text-gray-200 font-medium"
+      >
+        Try it risk free
+      </button>
+      <div class="flex flex-col items-center sm:items-start">
+        <div class="flex text-yellow-400 mb-1">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current"
+            viewBox="0 0 20 20"><path
+              d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.373 2.454c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.63 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current"
+            viewBox="0 0 20 20"><path
+              d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.373 2.454c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.63 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current"
+            viewBox="0 0 20 20"><path
+              d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.373 2.454c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.63 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current"
+            viewBox="0 0 20 20"><path
+              d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.373 2.454c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.63 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current"
+            viewBox="0 0 20 20"><path
+              d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 00.95.69h4.175c.969 0 1.371 1.24.588 1.81l-3.38 2.455a1 1 0 00-.364 1.118l1.287 3.966c.3.922-.755 1.688-1.54 1.118L10 14.347l-3.373 2.454c-.784.57-1.838-.196-1.539-1.118l1.287-3.966a1 1 0 00-.364-1.118L2.63 9.394c-.783-.57-.38-1.81.588-1.81h4.175a1 1 0 00.95-.69l1.286-3.967z"/></svg>
+        </div>
+        <span class="text-sm text-gray-800">5.0 Shopify Rating</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative flex items-center justify-center">
+    <img
+      src="./images/hero-paper.png"
+      alt="Background Hero"
+      class="absolute inset-0 w-full h-full object-contain"
+    />
+    <img
+      src="./images/hero-img.png"
+      alt="Foreground Hero"
+      class="relative w-3/4 h-auto z-10"
+    />
+  </div>
+</div>
+
+
+<app-footer />
